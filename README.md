@@ -8,9 +8,9 @@ I build practical web and Android applications, AI-assisted automation, and real
 ## Featured projects
 
 ### 🃏 SHOW — Lowest Hand Wins
-**Live Android game** · Hybrid Android / real-time multiplayer
+**Live Android game · v2.2.38 Royal** · Hybrid Android / real-time multiplayer
 
-A mobile-first card game with friends rooms, local Wi-Fi play, bot practice, voice chat, reconnect support, and match history. Backend gameplay is server-authoritative.
+A mobile-first card game with private online rooms, local Wi-Fi play, bot practice, optional voice chat, reconnect support, rematches, and match history. Features include an in-app update system, tutorial, themed gameplay, and server-authoritative game logic.
 
 **Stack:** Java, Android SDK, HTML, CSS, JavaScript, Cloudflare Workers and Durable Objects.
 
@@ -28,12 +28,8 @@ A responsive showcase for business websites, booking flows, catalogues, admissio
 
 [Explore the website](https://thaara-digital.pages.dev/)
 
-### 🤖 JARVIS — Personal AI Operator
-**Private development prototype** · AI agents & local automation
-
-A Python-based assistant with local conversation history, editable memory, task planning, approval-gated Windows tools, and recovery checkpoints. Supports local Ollama models and a configurable model provider. Separately experimenting with self-hosted Hermes for AI assistant workflows.
-
-**Stack:** Python, SQLite, Ollama, Windows / WSL.
+### ANA
+**Project showcase coming soon.**
 
 ### ♠️ Bluff — Apni Mehfil
 **Live browser game** · Friends multiplayer
